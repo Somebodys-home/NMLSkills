@@ -25,7 +25,11 @@ public class SkillBars {
         new BukkitRunnable() {
             @Override
             public void run() {
-                for (UUID uuid : showSkillBarTimers.keySet()) {
+                Iterator<Map.Entry<UUID, HashMap<Skill, Integer>>> showSkillBarTimersIterator = showSkillBarTimers.entrySet().iterator();
+
+                while (showSkillBarTimersIterator.hasNext()) {
+                    Map.Entry<UUID, HashMap<Skill, Integer>> entry = showSkillBarTimersIterator.next();
+                    UUID uuid = entry.getKey();
                     Player player = Bukkit.getPlayer(uuid);
                     HashMap<Skill, Integer> skillTimers = showSkillBarTimers.get(uuid);
                     Iterator<Map.Entry<Skill, Integer>> iterator = skillTimers.entrySet().iterator();
@@ -49,6 +53,7 @@ public class SkillBars {
                         skillTimer.setValue(time - 1);
                     }
                 }
+
             }
         }.runTaskTimer(nmlSkills, 0, 1);
     }

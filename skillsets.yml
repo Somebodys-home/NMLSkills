@@ -7,17 +7,17 @@ cf942050-e942-4990-a113-e3df70b289be:
     farming: 1
     crafting: 1
     cooking: 1
-    acrobatics: 9
+    acrobatics: 10
     stealth: 1
-    soldier: 99
+    soldier: 1
     marauder: 99
     assassin: 99
     cavalier: 99
-    martialArtist: 99
+    martialArtist: 100
     shieldHero: 99
     marksman: 99
     sorcerer: 99
-    primordial: 99
+    primordial: 100
     hallowed: 99
     annulled: 99
     combatExp: 0
@@ -29,14 +29,14 @@ cf942050-e942-4990-a113-e3df70b289be:
     cookingExp: 0
     acrobaticsExp: 0
     stealthExp: 0
-    soldierExp: 0
-    marauderExp: 0
+    soldierExp: 20
+    marauderExp: 20
     assassinExp: 0
     cavalierExp: 0
-    martialArtistExp: 0
-    shieldHeroExp: 0
+    martialArtistExp: 70
+    shieldHeroExp: 25
     marksmanExp: 0
     sorcererExp: 0
-    primordialExp: 0
+    primordialExp: 15
     hallowedExp: 0
     annulledExp: 0
