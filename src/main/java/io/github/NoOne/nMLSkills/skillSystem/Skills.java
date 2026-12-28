@@ -131,8 +131,8 @@ public class Skills {
     }
 
     // returns the progress percent that the player is for leveling up for given skill (0 -> 1)
-    public int calculateExpPercent(Skill skill) {
-        return skillExps.get(skill) / calculateExpToLvlUpSkill(skill);
+    public double calculateExpPercent(Skill skill) {
+        return (double) skillExps.get(skill) / calculateExpToLvlUpSkill(skill);
     }
 
     public HashMap<Skill, Integer> getExpertiseSkills() {
