@@ -84,8 +84,8 @@
             <url>https://repo.papermc.io/repository/maven-public/</url>
         </repository>
         <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
+            <id>github</id>
+            <url>https://maven.pkg.github.com/somebodys-home/*</url> <!-- This allows access to all packages/repos under somebodys-home -->
         </repository>
     </repositories>
 
@@ -97,19 +97,20 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>MenuSystem</artifactId>
-            <version>2874d1bb00</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlconfig</artifactId>
+            <version>1.0-SNAPSHOT</version>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLConfig</artifactId>
-            <version>4460f2fe0e</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlmenus</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLItems</artifactId>
-            <version>ed82ecca53</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlitems</artifactId>
+            <version>1.0-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

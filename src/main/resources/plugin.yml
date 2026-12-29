@@ -4,6 +4,9 @@ version: '${version}'
 main: io.github.NoOne.nMLSkills.NMLSkills
 api-version: '26.3'
 load: POSTWORLD
+depend:
+  - NMLMenus
+  - NMLItems
 commands:
   skills:
     description: Opens your skills menu

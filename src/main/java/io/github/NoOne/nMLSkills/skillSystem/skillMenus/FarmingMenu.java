@@ -1,7 +1,7 @@
 package io.github.NoOne.nMLSkills.skillSystem.skillMenus;
 
-import io.github.NoOne.menuSystem.Menu;
 import io.github.NoOne.nMLItems.ItemCreator;
+import io.github.NoOne.nMLMenus.Menu;
 import io.github.NoOne.nMLSkills.NMLSkills;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;

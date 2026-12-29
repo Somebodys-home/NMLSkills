@@ -1,6 +1,5 @@
 package io.github.NoOne.nMLSkills;
 
-import io.github.NoOne.menuSystem.MenuListener;
 import io.github.NoOne.nMLConfig.ConfigTemplate;
 import io.github.NoOne.nMLSkills.commands.*;
 import io.github.NoOne.nMLSkills.skillSystem.SkillBars;
@@ -17,8 +16,6 @@ public class NMLSkills extends JavaPlugin {
         instance = this;
 
         saveSkillsConfig = new ConfigTemplate(this, "skillsets");
-        saveSkillsConfig.loadConfig();
-
         saveSkillsManager = new SaveSkillsManager(this);
         saveSkillsManager.loadSkillsFromConfig();
 
@@ -31,7 +28,6 @@ public class NMLSkills extends JavaPlugin {
         getCommand("maxSkills").setExecutor(new MaxSkillsCommand(this));
         getCommand("maxExpertiseSkills").setExecutor(new MaxExpertiseSkillsCommand(this));
         getServer().getPluginManager().registerEvents(new SkillListener(this), this);
-        getServer().getPluginManager().registerEvents(new MenuListener(), this);
     }
 
     @Override
