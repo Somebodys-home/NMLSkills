@@ -7,6 +7,8 @@ load: POSTWORLD
 depend:
   - NMLMenus
   - NMLItems
+loadbefore:
+  - NMLItems
 commands:
   skills:
     description: Opens your skills menu
